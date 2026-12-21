@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deep Space | VELORA – Where the Universe Becomes Wonder.</title>
+  <meta name="description" content="Explore deep space on VELORA — galaxies, black holes, nebulae, the life cycle of stars, and distant exoplanets beyond our Solar System.">
+
+  <!-- Google Fonts: Space Grotesk, Poppins & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS (CSS Only — Zero JavaScript) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Shared VELORA Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==================== STICKY NAVIGATION BAR ==================== -->
+  <header class="velora-navbar sticky-top">
+    <nav class="navbar navbar-expand-lg p-0" aria-label="Primary navigation">
+      <div class="container flex-wrap align-items-center justify-content-between">
+        <a class="velora-brand" href="index.html" aria-label="VELORA Home">
+          <span class="velora-brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="12" r="4.5" fill="url(#veloraGrad)" />
+              <ellipse cx="12" cy="12" rx="10" ry="3.8" transform="rotate(-24 12 12)" stroke="#C4B5FD" stroke-width="1.4" />
+              <circle cx="19.5" cy="7.5" r="1.4" fill="#FFFFFF" />
+              <defs>
+                <linearGradient id="veloraGrad" x1="7" y1="7" x2="17" y2="17" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#FFFFFF" />
+                  <stop offset="0.55" stop-color="#C4B5FD" />
+                  <stop offset="1" stop-color="#805AD5" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </span>
+          <span class="velora-brand-text">VELORA</span>
+        </a>
+
+        <input type="checkbox" id="velora-nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+        <label for="velora-nav-toggle" class="velora-toggler" aria-label="Open navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <div class="velora-nav-collapse flex-lg-grow-0 ms-lg-auto">
+          <ul class="navbar-nav align-items-lg-center gap-lg-1 mt-2 mt-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="planets.html">Solar System</a></li>
+            <li class="nav-item"><a class="nav-link active" href="discoveries.html" aria-current="page">Deep Space</a></li>
+            <li class="nav-item"><a class="nav-link" href="missions.html">Space Missions</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== PAGE HERO ==================== -->
+    <section class="page-hero text-center">
+      <div class="hero-bg-media" aria-hidden="true">
+        <img src="assets/images/galaxy-deep.jpg" alt="Deep space spiral galaxy illuminated by violet and sapphire starlight">
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <span class="section-kicker animate-fade-up">VELORA Deep Space Atlas</span>
+        <h1 class="page-hero-title mb-3 animate-fade-up animate-delay-1">
+          BEYOND OUR <span class="text-gradient">SOLAR SYSTEM</span>
+        </h1>
+        <p class="section-lead mx-auto mb-0 animate-fade-up animate-delay-2">
+          Enter the mysterious world of deep space.
+        </p>
+
+        <div class="anchor-pills animate-fade-up animate-delay-3">
+          <a href="#galaxies" class="anchor-pill">Galaxies</a>
+          <a href="#black-holes" class="anchor-pill">Black Holes</a>
+          <a href="#nebulae" class="anchor-pill">Nebulae</a>
+          <a href="#stars" class="anchor-pill">Stars</a>
+          <a href="#exoplanets" class="anchor-pill">Exoplanets</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 1. GALAXIES ==================== -->
+    <section id="galaxies" class="section-py">
+      <div class="container">
+        <div class="row align-items-center g-5 mb-5">
+          <div class="col-lg-6">
+            <span class="section-kicker">01 &middot; Cosmic Metropolises</span>
+            <h2 class="section-title">Galaxies</h2>
+            <p class="text-muted-cosmic mb-3">
+              A galaxy is an immense gravitationally bound city of stars, planetary systems, interstellar gas, cosmic dust, and invisible dark matter. Some dwarf galaxies contain a few million stars, while colossal supergiants hold trillions spanning hundreds of thousands of light-years.
+            </p>
+            <p class="text-muted-cosmic mb-0">
+              <strong class="text-white">Galaxy Formation:</strong> Shortly after the Big Bang, slight ripples in the density of hydrogen gas and dark matter pulled matter inward. Over billions of years, smaller protogalaxies collided and merged, triggering waves of furious starbirth and sculpting the sweeping spirals and glowing ovals we observe today.
+            </p>
+          </div>
+          <div class="col-lg-6">
+            <div class="feature-visual-frame">
+              <img src="assets/images/galaxy-deep.jpg" alt="Grand-design spiral galaxy glowing with purple, blue, and white-gold starlight">
+              <div class="feature-visual-caption">
+                <i class="bi bi-hurricane text-lavender me-1"></i> Over 2 trillion galaxies populate the observable universe.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Galaxy Types -->
+        <div class="row g-4 mb-4">
+          <div class="col-md-4">
+            <div class="glass-card p-4 h-100">
+              <div class="icon-badge mb-3"><i class="bi bi-hurricane"></i></div>
+              <h3 class="h5 mb-2">Spiral Galaxies</h3>
+              <p class="text-muted-cosmic small mb-0">
+                Characterized by luminous flattened disks, glowing central bulges, and sweeping star-forming spiral arms filled with blue young stars and violet nebulae.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="glass-card p-4 h-100">
+              <div class="icon-badge mb-3"><i class="bi bi-circle-half"></i></div>
+              <h3 class="h5 mb-2">Elliptical Galaxies</h3>
+              <p class="text-muted-cosmic small mb-0">
+                Smooth, rounded spheres or ovals composed mostly of ancient red and golden stars with little remaining gas for new star formation — often formed by major mergers.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="glass-card p-4 h-100">
+              <div class="icon-badge mb-3"><i class="bi bi-cloud-haze2"></i></div>
+              <h3 class="h5 mb-2">Irregular Galaxies</h3>
+              <p class="text-muted-cosmic small mb-0">
+                Asymmetric, chaotic stellar clouds without distinct spiral arms or symmetric cores, frequently twisted by close gravitational encounters with larger neighbors.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Milky Way & Andromeda -->
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <div class="glass-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h4 mb-0">The Milky Way</h3>
+                <span class="tag-chip">Barred Spiral</span>
+              </div>
+              <p class="text-muted-cosmic small mb-0">
+                Our home galaxy spans roughly 105,700 light-years across and hosts between 100 and 400 billion stars. Our Solar System resides along the Orion Spur, about 26,000 light-years from the galactic core, taking nearly 230 million years to complete one cosmic orbit.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="glass-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h3 class="h4 mb-0">Andromeda (M31)</h3>
+                <span class="tag-chip">Nearest Major Neighbor</span>
+              </div>
+              <p class="text-muted-cosmic small mb-0">
+                Located 2.5 million light-years away, Andromeda is the largest member of our Local Group with around one trillion stars. It is the most distant object visible to the unaided human eye — and in ~4.5 billion years, it will merge gracefully with the Milky Way.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="cosmic-divider">
+
+    <!-- ==================== 2. BLACK HOLES ==================== -->
+    <section id="black-holes" class="section-py">
+      <div class="container">
+        <div class="row align-items-center g-5 flex-lg-row-reverse mb-5">
+          <div class="col-lg-6">
+            <span class="section-kicker">02 &middot; Extremes of Gravity</span>
+            <h2 class="section-title">Black Holes</h2>
+            <p class="text-muted-cosmic mb-3">
+              A black hole is a region of spacetime where matter has been crushed so densely that gravity overwhelms every known force — preventing even light from escaping. Rather than a hollow hole, it represents an astonishing concentration of mass distorting space and time around it.
+            </p>
+            <p class="text-muted-cosmic mb-0">
+              <strong class="text-white">How They Form:</strong> Stellar-mass black holes are born when a massive star (at least ~20 times the mass of the Sun) exhausts its nuclear fuel, collapses violently inward, and triggers a brilliant supernova explosion — leaving behind an unstoppable gravitational remnant.
+            </p>
+          </div>
+          <div class="col-lg-6">
+            <div class="feature-visual-frame">
+              <img src="assets/images/black-hole.jpg" alt="Supermassive black hole event horizon framed by a glowing warped accretion disk">
+              <div class="feature-visual-caption">
+                <i class="bi bi-record-circle text-lavender me-1"></i> Gravitational lensing bends light from behind the accretion disk.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-xl-3">
+            <div class="glass-card p-4 h-100">
+              <div class="icon-badge mb-3"><i class="bi bi-circle"></i></div>
+              <h3 class="h5 mb-2">Event Horizon</h3>
+              <p class="text-muted-cosmic small mb-0">
+                The invisible "point of no return." Crossing this boundary requires traveling faster than the speed of light to ever escape — making return physically impossible.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <div class="glass-card p-4 h-100">
+              <div class="icon-badge mb-3"><i class="bi bi-bullseye"></i></div>
+              <h3 class="h5 mb-2">Singularity</h3>
+              <p class="text-muted-cosmic small mb-0">
+                At the heart of a black hole, Einstein's equations predict a point of near-infinite density where current laws of physics reach their frontier and quantum gravity awaits.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <div class="glass-card p-4 h-100">
+              <div class="icon-badge mb-3"><i class="bi bi-brightness-alt-high"></i></div>
+              <h3 class="h5 mb-2">Supermassive Giants</h3>
+              <p class="text-muted-cosmic small mb-0">
+                Lurking at the cores of nearly every large galaxy, these titans weigh millions to tens of billions of solar masses and power blazing luminous quasars across space.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <div class="glass-card p-4 h-100">
+              <div class="icon-badge mb-3"><i class="bi bi-award"></i></div>
+              <h3 class="h5 mb-2">Famous Discoveries</h3>
+              <p class="text-muted-cosmic small mb-0">
+                <strong class="text-white">Cygnus X-1</strong> (first widely confirmed), <strong class="text-white">M87*</strong> (first directly imaged in 2019), and <strong class="text-white">Sagittarius A*</strong> at the Milky Way's center.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="cosmic-divider">
+
+    <!-- ==================== 3. NEBULAE ==================== -->
+    <section id="nebulae" class="section-py">
+      <div class="container">
+        <div class="row align-items-center g-5 mb-5">
+          <div class="col-lg-6">
+            <span class="section-kicker">03 &middot; Sculpted Star Dust</span>
+            <h2 class="section-title">Nebulae</h2>
+            <p class="text-muted-cosmic mb-3">
+              Nebulae are vast, luminous clouds of hydrogen, helium, and microscopic cosmic dust drifting between the stars. Spanning light-years across, they act both as the <strong class="text-white">cradles of star formation</strong> — collapsing inward to spark new solar systems — and as ethereal shrouds shed by dying stars.
+            </p>
+            <p class="text-muted-cosmic mb-0">
+              Intense ultraviolet light from newborn stars carves breathtaking ridges and glowing pillars inside these clouds, illuminating the cosmos in brilliant shades of violet, crimson, sapphire, and amber.
+            </p>
+          </div>
+          <div class="col-lg-6">
+            <div class="feature-visual-frame">
+              <img src="assets/images/nebula-pillars.jpg" alt="Towering interstellar gas pillars inside a cosmic nebula illuminated by newborn stars">
+              <div class="feature-visual-caption">
+                <i class="bi bi-stars text-lavender me-1"></i> Dense knots inside molecular clouds ignite fresh clusters of stars.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4 mb-4">
+          <div class="col-md-4">
+            <div class="glass-card p-4 h-100">
+              <span class="tag-chip mb-3">Emission Nebula</span>
+              <h3 class="h5 mb-2">Self-Glowing Gas</h3>
+              <p class="text-muted-cosmic small mb-0">
+                Energized by scorching ultraviolet radiation from young nearby stars, ionized hydrogen and oxygen gases emit their own vibrant light like colossal cosmic neon signs.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="glass-card p-4 h-100">
+              <span class="tag-chip mb-3">Reflection Nebula</span>
+              <h3 class="h5 mb-2">Scattered Starlight</h3>
+              <p class="text-muted-cosmic small mb-0">
+                Rather than glowing independently, fine interstellar dust reflects and scatters light from adjacent bright stars — often painting delicate misty clouds in shimmering blue and lavender.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="glass-card p-4 h-100">
+              <span class="tag-chip mb-3">Dark Nebula</span>
+              <h3 class="h5 mb-2">Silhouetted Shadows</h3>
+              <p class="text-muted-cosmic small mb-0">
+                So dense and cold with dust that they block visible background starlight, dark nebulae appear as dramatic ink-black curtains concealing fledgling protostars within.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <div class="glass-card p-4 h-100">
+              <h3 class="h4 mb-2"><i class="bi bi-sparkles text-lavender me-2"></i>Orion Nebula (M42)</h3>
+              <p class="text-muted-cosmic small mb-0">
+                Resting just 1,344 light-years away in Orion's Sword, this radiant emission-and-reflection nebula is the closest major region of massive star formation to Earth — glowing softly even through backyard binoculars as hundreds of baby stars sculpt swirling protoplanetary disks.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="glass-card p-4 h-100">
+              <h3 class="h4 mb-2"><i class="bi bi-stars text-lavender me-2"></i>Eagle Nebula (M16)</h3>
+              <p class="text-muted-cosmic small mb-0">
+                Located roughly 5,700 light-years away in Serpens, the Eagle Nebula is home to the legendary "Pillars of Creation" — towering columns of cool hydrogen and dust stretching nearly 5 light-years tall, immortalized by both the Hubble and James Webb telescopes.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="cosmic-divider">
+
+    <!-- ==================== 4. STARS ==================== -->
+    <section id="stars" class="section-py">
+      <div class="container">
+        <div class="row align-items-center g-5 flex-lg-row-reverse mb-5">
+          <div class="col-lg-6">
+            <span class="section-kicker">04 &middot; Engines of Creation</span>
+            <h2 class="section-title">Stars &amp; Their Life Cycle</h2>
+            <p class="text-muted-cosmic mb-3">
+              Every star begins as a cold knot of gas inside a molecular nebula. Gravity compresses the cloud into a glowing <strong class="text-white">protostar</strong> until its core heats to millions of degrees and ignites <strong class="text-white">nuclear fusion</strong> — smashing hydrogen atoms into helium to release steady radiation that balances gravity for millions to trillions of years.
+            </p>
+            <p class="text-muted-cosmic mb-0">
+              A star's mass dictates its destiny: modest stars like the Sun fade gently into luminous white dwarfs, whereas massive giants live fast, die violently in dazzling <strong class="text-white">supernovae</strong>, and forge heavy elements such as gold, iron, and calcium.
+            </p>
+          </div>
+          <div class="col-lg-6">
+            <div class="feature-visual-frame">
+              <img src="assets/images/stars-supernova.jpg" alt="Supernova remnant filaments expanding around a radiant cluster of young stars">
+              <div class="feature-visual-caption">
+                <i class="bi bi-brightness-high text-lavender me-1"></i> Supernovae enrich galaxies with the elements of rocky planets and life.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Star Life Cycle Track -->
+        <div class="row g-3 mb-4">
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="glass-card lifecycle-step">
+              <div class="lifecycle-badge">01</div>
+              <h3 class="h6 mb-2">Stellar Nebula</h3>
+              <p class="text-muted-cosmic small mb-0">Gravity pulls gas &amp; dust together.</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="glass-card lifecycle-step">
+              <div class="lifecycle-badge">02</div>
+              <h3 class="h6 mb-2">Main Sequence</h3>
+              <p class="text-muted-cosmic small mb-0">Hydrogen fuses steadily into helium.</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="glass-card lifecycle-step">
+              <div class="lifecycle-badge">03</div>
+              <h3 class="h6 mb-2">Red Giant</h3>
+              <p class="text-muted-cosmic small mb-0">Outer layers swell as core fuel runs low.</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="glass-card lifecycle-step">
+              <div class="lifecycle-badge">04</div>
+              <h3 class="h6 mb-2">White Dwarf</h3>
+              <p class="text-muted-cosmic small mb-0">Dense Earth-sized remnant of Sun-like stars.</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="glass-card lifecycle-step">
+              <div class="lifecycle-badge">05</div>
+              <h3 class="h6 mb-2">Supernova</h3>
+              <p class="text-muted-cosmic small mb-0">Cataclysmic blast outshining a whole galaxy.</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="glass-card lifecycle-step">
+              <div class="lifecycle-badge">06</div>
+              <h3 class="h6 mb-2">Neutron Star</h3>
+              <p class="text-muted-cosmic small mb-0">Ultra-dense spinning core or black hole.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="cosmic-divider">
+
+    <!-- ==================== 5. EXOPLANETS ==================== -->
+    <section id="exoplanets" class="section-py">
+      <div class="container">
+        <div class="row align-items-center g-5 mb-5">
+          <div class="col-lg-6">
+            <span class="section-kicker">05 &middot; Distant Worlds</span>
+            <h2 class="section-title">Exoplanets</h2>
+            <p class="text-muted-cosmic mb-3">
+              Exoplanets are planets orbiting stars beyond our Sun. Once purely theoretical, more than 5,500 alien worlds have now been confirmed — from ultra-hot gas giants skimming starlight to frozen rogues drifting starless through interstellar space.
+            </p>
+            <p class="text-muted-cosmic mb-4">
+              Astronomers pay special attention to the <strong class="text-white">habitable zone</strong> — the orbital distance where temperatures could allow liquid water to pool on a rocky surface, creating a promising stage for chemistry and life.
+            </p>
+
+            <h3 class="h6 text-lavender text-uppercase mb-3" style="letter-spacing: 0.14em;">Primary Discovery Methods</h3>
+            <ul class="cosmic-list">
+              <li><strong class="text-white">Transit Photometry:</strong> Detects the tiny rhythmic dip in a star's brightness as a planet passes directly in front of it.</li>
+              <li><strong class="text-white">Radial Velocity:</strong> Measures the subtle gravitational wobble a planet induces in its host star's light spectrum.</li>
+              <li><strong class="text-white">Direct Imaging &amp; Microlensing:</strong> Captures infrared glow around distant stars or momentary magnification by foreground gravity.</li>
+            </ul>
+          </div>
+          <div class="col-lg-6">
+            <div class="feature-visual-frame">
+              <img src="assets/images/exoplanet-world.jpg" alt="Habitable ocean exoplanet with sapphire-lavender atmospheric rim orbiting a distant star">
+              <div class="feature-visual-caption">
+                <i class="bi bi-globe-americas text-lavender me-1"></i> Artist's impression of an ocean-bearing rocky exoplanet in the habitable zone.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Famous Exoplanets -->
+        <div class="row g-4">
+          <div class="col-md-6 col-xl-3">
+            <div class="glass-card p-4 h-100">
+              <span class="tag-chip mb-2">1995 Milestone</span>
+              <h3 class="h5 mb-2">51 Pegasi b</h3>
+              <p class="text-muted-cosmic small mb-0">
+                The first confirmed exoplanet discovered orbiting a Sun-like star — a scorching "hot Jupiter" completing one orbit in just 4.2 Earth days.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <div class="glass-card p-4 h-100">
+              <span class="tag-chip mb-2">Super-Earth</span>
+              <h3 class="h5 mb-2">Kepler-452b</h3>
+              <p class="text-muted-cosmic small mb-0">
+                Orbiting inside the habitable zone of a Sun-like star 1,400 light-years away, its year lasts 385 days — remarkably similar to Earth's.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <div class="glass-card p-4 h-100">
+              <span class="tag-chip mb-2">7-Planet System</span>
+              <h3 class="h5 mb-2">TRAPPIST-1e</h3>
+              <p class="text-muted-cosmic small mb-0">
+                One of seven Earth-sized worlds hugging a cool red dwarf star, strongly considered among the most promising rocky candidates for liquid oceans.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <div class="glass-card p-4 h-100">
+              <span class="tag-chip mb-2">4.24 Light-Years</span>
+              <h3 class="h5 mb-2">Proxima Centauri b</h3>
+              <p class="text-muted-cosmic small mb-0">
+                Our closest known exoplanet neighbor, orbiting inside the temperate zone of the nearest star to the Sun — though bathed in intense stellar flares.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-5">
+          <a href="missions.html" class="btn-cosmic-primary">
+            <span>Explore Space Missions</span>
+            <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== CONSISTENT PREMIUM FOOTER ==================== -->
+  <footer class="velora-footer">
+    <div class="container">
+      <div class="row g-4 g-lg-5">
+        <div class="col-lg-4">
+          <a class="velora-brand mb-3" href="index.html" aria-label="VELORA Home">
+            <span class="velora-brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="4.5" fill="url(#veloraFooterGrad)" />
+                <ellipse cx="12" cy="12" rx="10" ry="3.8" transform="rotate(-24 12 12)" stroke="#C4B5FD" stroke-width="1.4" />
+                <circle cx="19.5" cy="7.5" r="1.4" fill="#FFFFFF" />
+                <defs>
+                  <linearGradient id="veloraFooterGrad" x1="7" y1="7" x2="17" y2="17" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#FFFFFF" />
+                    <stop offset="0.55" stop-color="#C4B5FD" />
+                    <stop offset="1" stop-color="#805AD5" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="velora-brand-text">VELORA</span>
+          </a>
+          <p class="tagline-quote mb-2">Where the Universe Becomes Wonder.</p>
+          <p class="text-muted-cosmic small mb-4">
+            A modern static astronomy and space exploration platform designed to inspire curiosity about planets, galaxies, black holes, nebulae, and humanity's journey beyond Earth.
+          </p>
+          <div class="d-flex gap-2">
+            <a href="#" class="social-btn" aria-label="VELORA on X / Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-btn" aria-label="VELORA on Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="VELORA on YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="social-btn" aria-label="VELORA on GitHub"><i class="bi bi-github"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2 offset-lg-1">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right small"></i> Home</a></li>
+            <li><a href="planets.html"><i class="bi bi-chevron-right small"></i> Solar System</a></li>
+            <li><a href="discoveries.html"><i class="bi bi-chevron-right small"></i> Deep Space</a></li>
+            <li><a href="missions.html"><i class="bi bi-chevron-right small"></i> Space Missions</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right small"></i> About Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="planets.html#comparison"><i class="bi bi-chevron-right small"></i> Planet Table</a></li>
+            <li><a href="discoveries.html#galaxies"><i class="bi bi-chevron-right small"></i> Galaxies</a></li>
+            <li><a href="discoveries.html#black-holes"><i class="bi bi-chevron-right small"></i> Black Holes</a></li>
+            <li><a href="discoveries.html#nebulae"><i class="bi bi-chevron-right small"></i> Nebulae &amp; Stars</a></li>
+            <li><a href="discoveries.html#exoplanets"><i class="bi bi-chevron-right small"></i> Exoplanets</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+          <h3 class="footer-heading">Highlights</h3>
+          <ul class="footer-links">
+            <li><a href="missions.html#apollo-11"><i class="bi bi-chevron-right small"></i> Apollo 11</a></li>
+            <li><a href="missions.html#voyager"><i class="bi bi-chevron-right small"></i> Voyager 1 &amp; 2</a></li>
+            <li><a href="missions.html#jwst"><i class="bi bi-chevron-right small"></i> James Webb Telescope</a></li>
+            <li><a href="missions.html#isro"><i class="bi bi-chevron-right small"></i> ISRO Missions</a></li>
+            <li><a href="about.html#contact"><i class="bi bi-chevron-right small"></i> Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <p class="small text-muted-cosmic mb-0">&copy; 2026 VELORA. All Rights Reserved.</p>
+        <p class="small text-muted-cosmic mb-0">Built with HTML5, CSS3 &amp; Bootstrap 5 &middot; Static Cosmic Atlas</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

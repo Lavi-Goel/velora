@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VELORA | Where the Universe Becomes Wonder.</title>
+  <meta name="description" content="VELORA is a space exploration and astronomy platform where the universe becomes wonder. Discover planets, galaxies, black holes, stars, nebulae, and historic space missions.">
+
+  <!-- Google Fonts: Space Grotesk, Poppins & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS (CSS Only — Zero JavaScript) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Shared VELORA Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==================== STICKY NAVIGATION BAR ==================== -->
+  <header class="velora-navbar sticky-top">
+    <nav class="navbar navbar-expand-lg p-0" aria-label="Primary navigation">
+      <div class="container flex-wrap align-items-center justify-content-between">
+        <a class="velora-brand" href="index.html" aria-label="VELORA Home">
+          <span class="velora-brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="12" r="4.5" fill="url(#veloraGrad)" />
+              <ellipse cx="12" cy="12" rx="10" ry="3.8" transform="rotate(-24 12 12)" stroke="#C4B5FD" stroke-width="1.4" />
+              <circle cx="19.5" cy="7.5" r="1.4" fill="#FFFFFF" />
+              <defs>
+                <linearGradient id="veloraGrad" x1="7" y1="7" x2="17" y2="17" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#FFFFFF" />
+                  <stop offset="0.55" stop-color="#C4B5FD" />
+                  <stop offset="1" stop-color="#805AD5" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </span>
+          <span class="velora-brand-text">VELORA</span>
+        </a>
+
+        <!-- Pure-CSS Responsive Toggle (Zero JavaScript) -->
+        <input type="checkbox" id="velora-nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+        <label for="velora-nav-toggle" class="velora-toggler" aria-label="Open navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <div class="velora-nav-collapse flex-lg-grow-0 ms-lg-auto">
+          <ul class="navbar-nav align-items-lg-center gap-lg-1 mt-2 mt-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html" aria-current="page">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="planets.html">Solar System</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="discoveries.html">Deep Space</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="missions.html">Space Missions</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About Us</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== FULL-SCREEN HERO SECTION ==================== -->
+    <section class="hero-fullscreen">
+      <div class="hero-bg-media" aria-hidden="true">
+        <img src="assets/images/hero-cosmos.jpg" alt="Cinematic deep space spiral galaxy with violet nebula clouds and distant ringed planet horizon">
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-8">
+            <div class="hero-tagline-chip mb-4 animate-fade-up">
+              <i class="bi bi-stars text-lavender"></i>
+              <span>Where the Universe Becomes Wonder.</span>
+            </div>
+
+            <h1 class="hero-title mb-4 animate-fade-up animate-delay-1">
+              THE UNIVERSE<br>
+              <span class="text-gradient">IS WAITING.</span>
+            </h1>
+
+            <p class="hero-subtitle mb-4 animate-fade-up animate-delay-2">
+              Discover the infinite beauty of space, explore distant galaxies and uncover the mysteries of the cosmos.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 animate-fade-up animate-delay-3">
+              <a href="#explore-universe" class="btn-cosmic-primary">
+                <i class="bi bi-compass"></i>
+                <span>Explore the Universe</span>
+              </a>
+              <a href="planets.html" class="btn-cosmic-glass">
+                <i class="bi bi-globe2"></i>
+                <span>Discover Space</span>
+              </a>
+            </div>
+
+            <div class="hero-metrics animate-fade-up animate-delay-3">
+              <div>
+                <div class="hero-metric-value">13.8B</div>
+                <div class="hero-metric-label">Years Cosmic Age</div>
+              </div>
+              <div>
+                <div class="hero-metric-value">2T+</div>
+                <div class="hero-metric-label">Observable Galaxies</div>
+              </div>
+              <div>
+                <div class="hero-metric-value">8</div>
+                <div class="hero-metric-label">Solar Worlds</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 d-none d-lg-block">
+            <div class="hero-spotlight-card">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <span class="tag-chip"><i class="bi bi-broadcast"></i> Featured Atlas</span>
+                <span class="small text-muted-cosmic">VELORA Archive</span>
+              </div>
+              <div class="rounded-4 overflow-hidden mb-3" style="aspect-ratio: 16 / 10; border: 1px solid rgba(196, 181, 253, 0.22);">
+                <img src="assets/images/galaxy-deep.jpg" alt="Spiral galaxy deep space view from the VELORA archive" class="w-100 h-100 object-fit-cover">
+              </div>
+              <h2 class="h5 fw-semibold mb-2">Journey Beyond the Horizon</h2>
+              <p class="small text-muted-cosmic mb-3">
+                From the scorched craters of Mercury to newborn stars inside glowing nebulae, travel through curated cosmic chapters.
+              </p>
+              <a href="discoveries.html" class="explore-card-arrow">
+                <span>Enter Deep Space</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#intro-space" class="scroll-indicator" aria-label="Scroll to Introduction to Space">
+        <span>Scroll</span>
+        <i class="bi bi-chevron-down fs-5"></i>
+      </a>
+    </section>
+
+    <!-- ==================== INTRODUCTION TO SPACE ==================== -->
+    <section id="intro-space" class="section-py">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="section-kicker">Introduction to Space</span>
+            <h2 class="section-title">A Vast Symphony of <span class="text-gradient">Light, Time &amp; Gravity</span></h2>
+            <p class="text-muted-cosmic mb-3">
+              Beyond Earth's thin blue veil lies an incomprehensibly vast expanse stretching across 93 billion light-years of observable space. Every photon arriving from a distant star began its voyage centuries, millennia, or billions of years ago — making astronomy a living window into cosmic history.
+            </p>
+            <p class="text-muted-cosmic mb-4">
+              <strong class="text-white">VELORA</strong> invites curious minds to step past the familiar horizon. Whether you are charting the eight planets orbiting our Sun, peering toward the event horizon of a supermassive black hole, or tracing humanity's boldest robotic explorers, this is where science meets awe.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="about.html" class="btn-cosmic-glass">
+                <i class="bi bi-info-circle"></i>
+                <span>About VELORA</span>
+              </a>
+              <a href="missions.html" class="btn-cosmic-primary">
+                <i class="bi bi-rocket-takeoff"></i>
+                <span>View Space Missions</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="row g-3">
+              <div class="col-12">
+                <div class="glass-card p-4 d-flex gap-3 align-items-start">
+                  <div class="icon-badge"><i class="bi bi-sun"></i></div>
+                  <div>
+                    <h3 class="h5 mb-1">Cosmic Origins</h3>
+                    <p class="text-muted-cosmic small mb-0">
+                      Everything around us — from carbon in living cells to iron in planetary cores — was forged inside ancient stars and scattered across space by dramatic supernovae.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="glass-card p-4 h-100">
+                  <div class="icon-badge mb-3"><i class="bi bi-stars"></i></div>
+                  <h3 class="h5 mb-2">Stellar Nurseries</h3>
+                  <p class="text-muted-cosmic small mb-0">
+                    Colossal clouds of glowing dust and hydrogen collapse under gravity to ignite brand-new generations of radiant stars.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="glass-card p-4 h-100">
+                  <div class="icon-badge mb-3"><i class="bi bi-telescope"></i></div>
+                  <h3 class="h5 mb-2">Endless Discovery</h3>
+                  <p class="text-muted-cosmic small mb-0">
+                    Modern space observatories reveal exoplanets, colliding galaxies, and faint infrared echoes from the dawn of time.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="cosmic-divider">
+
+    <!-- ==================== EXPLORE THE UNIVERSE (4 IMAGE CARDS) ==================== -->
+    <section id="explore-universe" class="section-py">
+      <div class="container">
+        <div class="row justify-content-between align-items-end g-3 mb-5">
+          <div class="col-lg-7">
+            <span class="section-kicker">Explore the Universe</span>
+            <h2 class="section-title mb-2">Four Gateways Into the <span class="text-gradient">Unknown</span></h2>
+            <p class="section-lead mb-0">
+              Choose your destination and traverse the structures that shape our cosmic neighborhood and the farthest reaches of deep space.
+            </p>
+          </div>
+          <div class="col-lg-auto">
+            <a href="discoveries.html" class="btn-cosmic-glass">
+              <span>All Deep Space Topics</span>
+              <i class="bi bi-arrow-up-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <!-- Card 1: Solar System -->
+          <div class="col-md-6 col-xl-3">
+            <a href="planets.html" class="explore-card" aria-label="Explore the Solar System">
+              <img src="assets/images/saturn.jpg" alt="Ringed planet Saturn illuminated against deep starry space representing the Solar System">
+              <div class="explore-card-overlay"></div>
+              <span class="explore-card-tag"><i class="bi bi-globe me-1"></i> 8 Planets</span>
+              <div class="explore-card-body">
+                <h3 class="h4 fw-bold mb-2">Solar System</h3>
+                <p class="small text-muted-cosmic mb-3">
+                  Rocky inner worlds, swirling gas giants, icy moons, and the fiery star anchoring them all.
+                </p>
+                <span class="explore-card-arrow">Explore Worlds <i class="bi bi-arrow-right"></i></span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Card 2: Galaxies -->
+          <div class="col-md-6 col-xl-3">
+            <a href="discoveries.html#galaxies" class="explore-card" aria-label="Explore Galaxies">
+              <img src="assets/images/galaxy-deep.jpg" alt="Luminous spiral galaxy with purple and blue starlight arms">
+              <div class="explore-card-overlay"></div>
+              <span class="explore-card-tag"><i class="bi bi-hurricane me-1"></i> Star Cities</span>
+              <div class="explore-card-body">
+                <h3 class="h4 fw-bold mb-2">Galaxies</h3>
+                <p class="small text-muted-cosmic mb-3">
+                  Sprawling spiral, elliptical, and irregular islands bound together by gravity and dark matter.
+                </p>
+                <span class="explore-card-arrow">View Galaxies <i class="bi bi-arrow-right"></i></span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Card 3: Black Holes -->
+          <div class="col-md-6 col-xl-3">
+            <a href="discoveries.html#black-holes" class="explore-card" aria-label="Explore Black Holes">
+              <img src="assets/images/black-hole.jpg" alt="Supermassive black hole surrounded by glowing amber and violet accretion disk">
+              <div class="explore-card-overlay"></div>
+              <span class="explore-card-tag"><i class="bi bi-record-circle me-1"></i> Event Horizon</span>
+              <div class="explore-card-body">
+                <h3 class="h4 fw-bold mb-2">Black Holes</h3>
+                <p class="small text-muted-cosmic mb-3">
+                  Gravity pushed to its ultimate extreme, where spacetime bends and not even light escapes.
+                </p>
+                <span class="explore-card-arrow">Cross the Horizon <i class="bi bi-arrow-right"></i></span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Card 4: Stars and Nebulae -->
+          <div class="col-md-6 col-xl-3">
+            <a href="discoveries.html#nebulae" class="explore-card" aria-label="Explore Stars and Nebulae">
+              <img src="assets/images/nebula-pillars.jpg" alt="Cosmic nebula pillars glowing in deep purple, violet, and lavender starlight">
+              <div class="explore-card-overlay"></div>
+              <span class="explore-card-tag"><i class="bi bi-stars me-1"></i> Nurseries</span>
+              <div class="explore-card-body">
+                <h3 class="h4 fw-bold mb-2">Stars and Nebulae</h3>
+                <p class="small text-muted-cosmic mb-3">
+                  Sculpted pillars of glowing cosmic dust where stellar life ignites, burns, and transforms.
+                </p>
+                <span class="explore-card-arrow">Discover Nebulae <i class="bi bi-arrow-right"></i></span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="cosmic-divider">
+
+    <!-- ==================== AMAZING SPACE FACTS ==================== -->
+    <section id="space-facts" class="section-py">
+      <div class="container">
+        <div class="text-center mx-auto mb-5" style="max-width: 720px;">
+          <span class="section-kicker">Amazing Space Facts</span>
+          <h2 class="section-title">Scale That Defies <span class="text-gradient">Imagination</span></h2>
+          <p class="section-lead mx-auto">
+            The universe operates on numbers so immense and physics so astonishing that reality routinely surpasses science fiction.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="glass-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <div class="fact-number">1.3M</div>
+                <i class="bi bi-sun text-lavender fs-4"></i>
+              </div>
+              <h3 class="h5 mb-2">Earths Inside the Sun</h3>
+              <p class="text-muted-cosmic small mb-0">
+                Our Sun holds 99.86% of the Solar System's total mass. Roughly 1.3 million Earth-sized planets could fit inside its fiery volume.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="glass-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <div class="fact-number">299,792</div>
+                <i class="bi bi-lightning-charge text-lavender fs-4"></i>
+              </div>
+              <h3 class="h5 mb-2">km/s Speed of Light</h3>
+              <p class="text-muted-cosmic small mb-0">
+                Even at the universe's ultimate speed limit, sunlight takes 8 minutes and 20 seconds to reach Earth — and over 4 years to reach the nearest star.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="glass-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <div class="fact-number">243 Days</div>
+                <i class="bi bi-arrow-repeat text-lavender fs-4"></i>
+              </div>
+              <h3 class="h5 mb-2">A Longer Day Than Year</h3>
+              <p class="text-muted-cosmic small mb-0">
+                Venus spins backward so slowly that one full rotation takes 243 Earth days, while its entire orbit around the Sun takes just 225 Earth days.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="glass-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <div class="fact-number">100M+</div>
+                <i class="bi bi-moon-stars text-lavender fs-4"></i>
+              </div>
+              <h3 class="h5 mb-2">Year-Long Footprints</h3>
+              <p class="text-muted-cosmic small mb-0">
+                With no wind, rain, or flowing water to erode the lunar surface, footprints left by Apollo astronauts can endure for millions of years.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="glass-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <div class="fact-number">1B Tons</div>
+                <i class="bi bi-circle-fill text-lavender fs-5"></i>
+              </div>
+              <h3 class="h5 mb-2">Neutron Star Density</h3>
+              <p class="text-muted-cosmic small mb-0">
+                The collapsed core left after a massive supernova is so dense that a single teaspoon of neutron star matter weighs roughly a billion tons.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="glass-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <div class="fact-number">5,500+</div>
+                <i class="bi bi-globe-americas text-lavender fs-4"></i>
+              </div>
+              <h3 class="h5 mb-2">Confirmed Exoplanets</h3>
+              <p class="text-muted-cosmic small mb-0">
+                Astronomers have verified thousands of alien worlds orbiting distant stars — from scorching lava planets to ocean-rich super-Earths.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="cosmic-divider">
+
+    <!-- ==================== FEATURED ASTRONOMICAL DISCOVERIES ==================== -->
+    <section id="featured-discoveries" class="section-py">
+      <div class="container">
+        <div class="row justify-content-between align-items-end g-3 mb-5">
+          <div class="col-lg-7">
+            <span class="section-kicker">Featured Discoveries</span>
+            <h2 class="section-title mb-2">Breakthroughs That <span class="text-gradient">Rewrote Astronomy</span></h2>
+            <p class="section-lead mb-0">
+              Highlights from the observatories, probes, and cosmic milestones redefining our place among the stars.
+            </p>
+          </div>
+          <div class="col-lg-auto">
+            <a href="missions.html" class="btn-cosmic-glass">
+              <span>Explore Timeline</span>
+              <i class="bi bi-clock-history"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <article class="glass-card h-100 d-flex flex-column">
+              <div class="media-card-img-wrap">
+                <img src="assets/images/mission-jwst.jpg" alt="Stephan's Quintet interacting galaxies captured in infrared by the James Webb Space Telescope">
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <div class="d-flex gap-2 mb-3">
+                  <span class="tag-chip">Infrared Era</span>
+                  <span class="tag-chip">Deep Field</span>
+                </div>
+                <h3 class="h4 mb-2">Early Galaxies Unveiled</h3>
+                <p class="text-muted-cosmic small mb-4">
+                  By capturing ancient infrared light stretched across billions of years, the James Webb Space Telescope reveals remarkably bright galaxies formed only a few hundred million years after the Big Bang.
+                </p>
+                <a href="missions.html#jwst" class="explore-card-arrow mt-auto">
+                  <span>Read Mission Brief</span>
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4">
+            <article class="glass-card h-100 d-flex flex-column">
+              <div class="media-card-img-wrap">
+                <img src="assets/images/black-hole.jpg" alt="Luminous glowing ring surrounding the shadow of a supermassive black hole">
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <div class="d-flex gap-2 mb-3">
+                  <span class="tag-chip">Relativity</span>
+                  <span class="tag-chip">M87* &amp; Sgr A*</span>
+                </div>
+                <h3 class="h4 mb-2">Shadow of the Event Horizon</h3>
+                <p class="text-muted-cosmic small mb-4">
+                  Linking radio telescopes into an Earth-sized interferometer, astronomers imaged the fiery ring of superheated gas framing supermassive black holes at the hearts of M87 and our own Milky Way.
+                </p>
+                <a href="discoveries.html#black-holes" class="explore-card-arrow mt-auto">
+                  <span>Explore Black Holes</span>
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4">
+            <article class="glass-card h-100 d-flex flex-column">
+              <div class="media-card-img-wrap">
+                <img src="assets/images/exoplanet-world.jpg" alt="Habitable zone ocean exoplanet illuminated by a distant star in crescent phase">
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <div class="d-flex gap-2 mb-3">
+                  <span class="tag-chip">Astrobiology</span>
+                  <span class="tag-chip">Exoplanets</span>
+                </div>
+                <h3 class="h4 mb-2">Worlds in the Habitable Zone</h3>
+                <p class="text-muted-cosmic small mb-4">
+                  From TRAPPIST-1's compact planetary family to Proxima Centauri b, scientists are analyzing starlight filtering through alien atmospheres in search of water vapor and biosignatures.
+                </p>
+                <a href="discoveries.html#exoplanets" class="explore-card-arrow mt-auto">
+                  <span>Explore Exoplanets</span>
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CALL TO ACTION ==================== -->
+    <section class="section-py-sm">
+      <div class="container">
+        <div class="glass-card p-4 p-md-5 text-center" style="background: linear-gradient(135deg, rgba(48, 32, 92, 0.52) 0%, rgba(11, 16, 38, 0.85) 60%, rgba(128, 90, 213, 0.24) 100%);">
+          <span class="section-kicker mb-3">Begin Your Voyage</span>
+          <h2 class="section-title mb-3">Where the Universe Becomes <span class="text-gradient">Wonder.</span></h2>
+          <p class="section-lead mx-auto mb-4">
+            Step through our eight planetary neighbors, dive into deep-space astrophysics, or trace the human spirit reaching toward the stars.
+          </p>
+          <div class="d-flex flex-wrap justify-content-center gap-3">
+            <a href="planets.html" class="btn-cosmic-primary">
+              <i class="bi bi-globe2"></i>
+              <span>Tour the Solar System</span>
+            </a>
+            <a href="about.html#contact" class="btn-cosmic-glass">
+              <i class="bi bi-envelope"></i>
+              <span>Connect With VELORA</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== CONSISTENT PREMIUM FOOTER ==================== -->
+  <footer class="velora-footer">
+    <div class="container">
+      <div class="row g-4 g-lg-5">
+        <div class="col-lg-4">
+          <a class="velora-brand mb-3" href="index.html" aria-label="VELORA Home">
+            <span class="velora-brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="4.5" fill="url(#veloraFooterGrad)" />
+                <ellipse cx="12" cy="12" rx="10" ry="3.8" transform="rotate(-24 12 12)" stroke="#C4B5FD" stroke-width="1.4" />
+                <circle cx="19.5" cy="7.5" r="1.4" fill="#FFFFFF" />
+                <defs>
+                  <linearGradient id="veloraFooterGrad" x1="7" y1="7" x2="17" y2="17" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#FFFFFF" />
+                    <stop offset="0.55" stop-color="#C4B5FD" />
+                    <stop offset="1" stop-color="#805AD5" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="velora-brand-text">VELORA</span>
+          </a>
+          <p class="tagline-quote mb-2">Where the Universe Becomes Wonder.</p>
+          <p class="text-muted-cosmic small mb-4">
+            A modern static astronomy and space exploration platform designed to inspire curiosity about planets, galaxies, black holes, nebulae, and humanity's journey beyond Earth.
+          </p>
+          <div class="d-flex gap-2">
+            <a href="#" class="social-btn" aria-label="VELORA on X / Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-btn" aria-label="VELORA on Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="VELORA on YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="social-btn" aria-label="VELORA on GitHub"><i class="bi bi-github"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2 offset-lg-1">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right small"></i> Home</a></li>
+            <li><a href="planets.html"><i class="bi bi-chevron-right small"></i> Solar System</a></li>
+            <li><a href="discoveries.html"><i class="bi bi-chevron-right small"></i> Deep Space</a></li>
+            <li><a href="missions.html"><i class="bi bi-chevron-right small"></i> Space Missions</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right small"></i> About Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="planets.html#comparison"><i class="bi bi-chevron-right small"></i> Planet Table</a></li>
+            <li><a href="discoveries.html#galaxies"><i class="bi bi-chevron-right small"></i> Galaxies</a></li>
+            <li><a href="discoveries.html#black-holes"><i class="bi bi-chevron-right small"></i> Black Holes</a></li>
+            <li><a href="discoveries.html#nebulae"><i class="bi bi-chevron-right small"></i> Nebulae &amp; Stars</a></li>
+            <li><a href="discoveries.html#exoplanets"><i class="bi bi-chevron-right small"></i> Exoplanets</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+          <h3 class="footer-heading">Highlights</h3>
+          <ul class="footer-links">
+            <li><a href="missions.html#apollo-11"><i class="bi bi-chevron-right small"></i> Apollo 11</a></li>
+            <li><a href="missions.html#voyager"><i class="bi bi-chevron-right small"></i> Voyager 1 &amp; 2</a></li>
+            <li><a href="missions.html#jwst"><i class="bi bi-chevron-right small"></i> James Webb Telescope</a></li>
+            <li><a href="missions.html#isro"><i class="bi bi-chevron-right small"></i> ISRO Missions</a></li>
+            <li><a href="about.html#contact"><i class="bi bi-chevron-right small"></i> Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <p class="small text-muted-cosmic mb-0">&copy; 2026 VELORA. All Rights Reserved.</p>
+        <p class="small text-muted-cosmic mb-0">Built with HTML5, CSS3 &amp; Bootstrap 5 &middot; Static Cosmic Atlas</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

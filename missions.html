@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Missions | VELORA – Where the Universe Becomes Wonder.</title>
+  <meta name="description" content="Trace humanity's greatest voyages beyond Earth on VELORA — Apollo 11, Voyager 1 and 2, Hubble, James Webb, Mars Rovers, and landmark ISRO missions.">
+
+  <!-- Google Fonts: Space Grotesk, Poppins & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS (CSS Only — Zero JavaScript) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Shared VELORA Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==================== STICKY NAVIGATION BAR ==================== -->
+  <header class="velora-navbar sticky-top">
+    <nav class="navbar navbar-expand-lg p-0" aria-label="Primary navigation">
+      <div class="container flex-wrap align-items-center justify-content-between">
+        <a class="velora-brand" href="index.html" aria-label="VELORA Home">
+          <span class="velora-brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="12" r="4.5" fill="url(#veloraGrad)" />
+              <ellipse cx="12" cy="12" rx="10" ry="3.8" transform="rotate(-24 12 12)" stroke="#C4B5FD" stroke-width="1.4" />
+              <circle cx="19.5" cy="7.5" r="1.4" fill="#FFFFFF" />
+              <defs>
+                <linearGradient id="veloraGrad" x1="7" y1="7" x2="17" y2="17" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#FFFFFF" />
+                  <stop offset="0.55" stop-color="#C4B5FD" />
+                  <stop offset="1" stop-color="#805AD5" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </span>
+          <span class="velora-brand-text">VELORA</span>
+        </a>
+
+        <input type="checkbox" id="velora-nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+        <label for="velora-nav-toggle" class="velora-toggler" aria-label="Open navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <div class="velora-nav-collapse flex-lg-grow-0 ms-lg-auto">
+          <ul class="navbar-nav align-items-lg-center gap-lg-1 mt-2 mt-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="planets.html">Solar System</a></li>
+            <li class="nav-item"><a class="nav-link" href="discoveries.html">Deep Space</a></li>
+            <li class="nav-item"><a class="nav-link active" href="missions.html" aria-current="page">Space Missions</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== PAGE HERO ==================== -->
+    <section class="page-hero text-center">
+      <div class="hero-bg-media" aria-hidden="true">
+        <img src="assets/images/stars-supernova.jpg" alt="Radiant supernova remnant and distant stars representing humanity's cosmic journey">
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <span class="section-kicker animate-fade-up">VELORA Exploration Archive</span>
+        <h1 class="page-hero-title mb-3 animate-fade-up animate-delay-1">
+          HUMANITY <span class="text-gradient">BEYOND EARTH</span>
+        </h1>
+        <p class="section-lead mx-auto mb-0 animate-fade-up animate-delay-2">
+          Every mission takes us closer to understanding the universe.
+        </p>
+
+        <div class="anchor-pills animate-fade-up animate-delay-3">
+          <a href="#apollo-11" class="anchor-pill">Apollo 11</a>
+          <a href="#voyager" class="anchor-pill">Voyager 1 &amp; 2</a>
+          <a href="#hubble" class="anchor-pill">Hubble</a>
+          <a href="#jwst" class="anchor-pill">James Webb</a>
+          <a href="#mars-rovers" class="anchor-pill">Mars Rovers</a>
+          <a href="#isro" class="anchor-pill">ISRO Missions</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VERTICAL TIMELINE ==================== -->
+    <section class="section-py">
+      <div class="container">
+        <div class="text-center mx-auto mb-5" style="max-width: 720px;">
+          <span class="section-kicker">Chronicle of Exploration</span>
+          <h2 class="section-title">Milestone <span class="text-gradient">Mission Timeline</span></h2>
+          <p class="section-lead mx-auto">
+            From the first human footsteps on the Moon to robotic pioneers crossing interstellar space and uncovering early galaxies.
+          </p>
+        </div>
+
+        <div class="cosmic-timeline">
+
+          <!-- 1. APOLLO 11 -->
+          <div id="apollo-11" class="timeline-item timeline-item-left">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <article class="glass-card timeline-card">
+              <div class="media-card-img-wrap">
+                <img src="assets/images/mission-apollo11.jpg" alt="Apollo 11 astronaut standing on the lunar surface during the first Moon landing">
+              </div>
+              <div class="p-4">
+                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+                  <span class="timeline-year"><i class="bi bi-calendar-event"></i> July 1969</span>
+                  <span class="tag-chip">NASA &middot; Crewed Lunar</span>
+                </div>
+                <h3 class="h3 mb-2">Apollo 11</h3>
+                <p class="text-muted-cosmic small mb-3">
+                  <strong class="text-white">Objective:</strong> Fulfill humanity's boldest ambition — land astronauts on the Moon and return them safely to Earth before the end of the 1960s.
+                </p>
+                <p class="text-muted-cosmic small mb-3">
+                  <strong class="text-white">Achievements:</strong> On July 20, 1969, Neil Armstrong and Buzz Aldrin descended inside the Lunar Module <em>Eagle</em> to the Sea of Tranquility while Michael Collins orbited above. They collected 21.5 kg of lunar rocks and deployed precision surface instruments.
+                </p>
+                <p class="text-muted-cosmic small mb-0">
+                  <strong class="text-lavender">Scientific Importance:</strong> Returned samples confirmed the Moon's ancient volcanic history and helped establish the giant-impact origin hypothesis while forever transforming human perspective.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- 2. VOYAGER 1 & 2 -->
+          <div id="voyager" class="timeline-item timeline-item-right">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <article class="glass-card timeline-card">
+              <div class="media-card-img-wrap">
+                <img src="assets/images/mission-voyager.jpg" alt="Voyager spacecraft exploring the outer planets and deep interstellar space">
+              </div>
+              <div class="p-4">
+                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+                  <span class="timeline-year"><i class="bi bi-calendar-event"></i> Launched 1977</span>
+                  <span class="tag-chip">NASA &middot; Interstellar</span>
+                </div>
+                <h3 class="h3 mb-2">Voyager 1 and 2</h3>
+                <p class="text-muted-cosmic small mb-3">
+                  <strong class="text-white">Objective:</strong> Exploit a rare planetary alignment occurring once every 175 years to study Jupiter and Saturn — and, for Voyager 2, Uranus and Neptune as well.
+                </p>
+                <p class="text-muted-cosmic small mb-3">
+                  <strong class="text-white">Achievements:</strong> Discovered active volcanoes on Io, icy fractures on Europa, nitrogen geysers on Triton, and captured the iconic <em>Pale Blue Dot</em> portrait of Earth. Both probes have crossed the heliopause into interstellar space carrying the Golden Record.
+                </p>
+                <p class="text-muted-cosmic small mb-0">
+                  <strong class="text-lavender">Scientific Importance:</strong> Remains the farthest human-made mission ever launched, transmitting priceless plasma and magnetic-field readings from beyond our Sun's protective bubble.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- 3. HUBBLE SPACE TELESCOPE -->
+          <div id="hubble" class="timeline-item timeline-item-left">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <article class="glass-card timeline-card">
+              <div class="media-card-img-wrap">
+                <img src="assets/images/mission-hubble.jpg" alt="Hubble Space Telescope orbiting above Earth's glowing blue horizon">
+              </div>
+              <div class="p-4">
+                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+                  <span class="timeline-year"><i class="bi bi-calendar-event"></i> Launched 1990</span>
+                  <span class="tag-chip">NASA / ESA &middot; Orbiting</span>
+                </div>
+                <h3 class="h3 mb-2">Hubble Space Telescope</h3>
+                <p class="text-muted-cosmic small mb-3">
+                  <strong class="text-white">Objective:</strong> Place a powerful optical and ultraviolet observatory above Earth's distorting atmosphere to observe the universe with razor-sharp clarity.
+                </p>
+                <p class="text-muted-cosmic small mb-3">
+                  <strong class="text-white">Achievements:</strong> Over more than three decades, Hubble logged over 1.6 million observations, pinned down the universe's age at 13.8 billion years, produced the legendary Ultra Deep Field, and photographed the Pillars of Creation.
+                </p>
+                <p class="text-muted-cosmic small mb-0">
+                  <strong class="text-lavender">Scientific Importance:</strong> Provided crucial evidence that cosmic expansion is accelerating due to dark energy and confirmed that supermassive black holes anchor most large galaxies.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- 4. JAMES WEBB SPACE TELESCOPE -->
+          <div id="jwst" class="timeline-item timeline-item-right">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <article class="glass-card timeline-card">
+              <div class="media-card-img-wrap">
+                <img src="assets/images/mission-jwst.jpg" alt="Stephan's Quintet interacting galaxies captured in infrared by the James Webb Space Telescope">
+              </div>
+              <div class="p-4">
+                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+                  <span class="timeline-year"><i class="bi bi-calendar-event"></i> Launched Dec 2021</span>
+                  <span class="tag-chip">NASA / ESA / CSA &middot; Infrared</span>
+                </div>
+                <h3 class="h3 mb-2">James Webb Space Telescope</h3>
+                <p class="text-muted-cosmic small mb-3">
+                  <strong class="text-white">Objective:</strong> Serve as humanity's premier infrared space observatory stationed 1.5 million km from Earth at the Sun–Earth L2 Lagrange point.
+                </p>
+                <p class="text-muted-cosmic small mb-3">
+                  <strong class="text-white">Achievements:</strong> Unfolded a 6.5-meter gold-coated beryllium mirror behind a tennis-court-sized sunshield. Captures crisp light from the earliest galaxies formed after the Big Bang and peers straight through dusty stellar nurseries.
+                </p>
+                <p class="text-muted-cosmic small mb-0">
+                  <strong class="text-lavender">Scientific Importance:</strong> Decodes the chemical atmospheres of distant exoplanets for water vapor, methane, and carbon dioxide while reshaping theories of early cosmic galaxy evolution.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- 5. MARS ROVERS -->
+          <div id="mars-rovers" class="timeline-item timeline-item-left">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <article class="glass-card timeline-card">
+              <div class="media-card-img-wrap">
+                <img src="assets/images/mission-mars-rover.jpg" alt="Robotic Mars rover navigating rocky crimson terrain on Mars">
+              </div>
+              <div class="p-4">
+                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+                  <span class="timeline-year"><i class="bi bi-calendar-event"></i> 1997 – Present</span>
+                  <span class="tag-chip">NASA &middot; Surface Geology</span>
+                </div>
+                <h3 class="h3 mb-2">Mars Rovers Fleet</h3>
+                <p class="text-muted-cosmic small mb-3">
+                  <strong class="text-white">Objective:</strong> Traverse ancient Martian landscapes to search for past liquid water, assess ancient habitability, and hunt for signs of microscopic life.
+                </p>
+                <ul class="cosmic-list mb-3">
+                  <li><strong class="text-white">Sojourner (1997):</strong> First wheeled vehicle to drive across another planet, proving mobile robotics on Mars.</li>
+                  <li><strong class="text-white">Spirit &amp; Opportunity (2004):</strong> Discovered unmistakable mineral signatures of ancient standing water; Opportunity trekked 45 km over 14 years.</li>
+                  <li><strong class="text-white">Curiosity (2012):</strong> Explores Gale Crater's Mount Sharp, confirming ancient lakes held all key chemical ingredients for life.</li>
+                  <li><strong class="text-white">Perseverance (2021):</strong> Surveys Jezero Crater river delta, seals rock cores for future return, and launched the historic <em>Ingenuity</em> helicopter.</li>
+                </ul>
+                <p class="text-muted-cosmic small mb-0">
+                  <strong class="text-lavender">Scientific Importance:</strong> Transformed Mars from a distant red pinpoint into a richly mapped ancient world poised for future human exploration.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- 6. ISRO -->
+          <div id="isro" class="timeline-item timeline-item-right">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <article class="glass-card timeline-card">
+              <div class="media-card-img-wrap">
+                <img src="assets/images/mission-isro.jpg" alt="Earth rising above the rugged lunar horizon symbolizing lunar exploration and ISRO's milestones">
+              </div>
+              <div class="p-4">
+                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+                  <span class="timeline-year"><i class="bi bi-calendar-event"></i> 2008 – Present</span>
+                  <span class="tag-chip">ISRO &middot; India</span>
+                </div>
+                <h3 class="h3 mb-2">ISRO Landmark Missions</h3>
+                <p class="text-muted-cosmic small mb-3">
+                  The Indian Space Research Organisation (ISRO) has won global acclaim for remarkably cost-effective, high-precision interplanetary and solar science missions advancing all of humanity.
+                </p>
+                <p class="text-muted-cosmic small mb-0">
+                  <strong class="text-lavender">Scientific Importance:</strong> From confirming lunar water ice to becoming the first nation to land near the Moon's south pole, ISRO exemplifies ingenuity and bold engineering beyond Earth.
+                </p>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <hr class="cosmic-divider">
+
+    <!-- ==================== ISRO DETAILED MISSION CARDS ==================== -->
+    <section class="section-py">
+      <div class="container">
+        <div class="text-center mx-auto mb-5" style="max-width: 720px;">
+          <span class="section-kicker">India in Deep Space</span>
+          <h2 class="section-title">ISRO's <span class="text-gradient">Five Trailblazing Missions</span></h2>
+          <p class="section-lead mx-auto">
+            A closer look at the objectives, milestones, and enduring scientific impact of ISRO's flagship lunar, Martian, and solar explorations.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="glass-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="timeline-year">2008</span>
+                <span class="tag-chip">Lunar Orbiter</span>
+              </div>
+              <h3 class="h4 mb-2">Chandrayaan-1</h3>
+              <p class="text-muted-cosmic small mb-2">
+                <strong class="text-white">Objective:</strong> High-resolution chemical, mineralogical, and topographic mapping of the Moon.
+              </p>
+              <p class="text-muted-cosmic small mb-0">
+                <strong class="text-lavender">Achievement:</strong> Confirmed the presence of water and hydroxyl molecules in lunar soil via its Moon Mineralogy Mapper — rewriting lunar science globally.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="glass-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="timeline-year">2019</span>
+                <span class="tag-chip">Lunar Orbiter</span>
+              </div>
+              <h3 class="h4 mb-2">Chandrayaan-2</h3>
+              <p class="text-muted-cosmic small mb-2">
+                <strong class="text-white">Objective:</strong> Combine an advanced orbiter, lander, and rover to investigate the Moon's polar region.
+              </p>
+              <p class="text-muted-cosmic small mb-0">
+                <strong class="text-lavender">Achievement:</strong> Although the lander suffered a hard landing, the orbiter remains active — delivering extraordinary high-resolution imagery, X-ray element maps, and ice insights.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="glass-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="timeline-year">2023</span>
+                <span class="tag-chip">South Pole Landing</span>
+              </div>
+              <h3 class="h4 mb-2">Chandrayaan-3</h3>
+              <p class="text-muted-cosmic small mb-2">
+                <strong class="text-white">Objective:</strong> Demonstrate safe soft landing and roving operations near the rugged lunar south pole.
+              </p>
+              <p class="text-muted-cosmic small mb-0">
+                <strong class="text-lavender">Achievement:</strong> On August 23, 2023, lander <em>Vikram</em> and rover <em>Pragyan</em> made India the first nation to land near the lunar south pole, detecting sulfur and mapping surface temperatures.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-6">
+            <div class="glass-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="timeline-year">2013–2014</span>
+                <span class="tag-chip">Mars Orbiter Mission</span>
+              </div>
+              <h3 class="h4 mb-2">Mangalyaan (MOM)</h3>
+              <p class="text-muted-cosmic small mb-2">
+                <strong class="text-white">Objective:</strong> Test interplanetary navigation technologies and study the Martian atmosphere, surface morphology, and mineralogy.
+              </p>
+              <p class="text-muted-cosmic small mb-0">
+                <strong class="text-lavender">Achievement:</strong> Made India the first Asian nation to reach Mars orbit — and the first country worldwide to succeed on its very first attempt — operating for nearly eight remarkable years.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-12 col-lg-6">
+            <div class="glass-card p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="timeline-year">2023–2024</span>
+                <span class="tag-chip">Solar Observatory</span>
+              </div>
+              <h3 class="h4 mb-2">Aditya-L1</h3>
+              <p class="text-muted-cosmic small mb-2">
+                <strong class="text-white">Objective:</strong> Continuously observe the Sun's outer atmosphere (corona), chromosphere, solar flares, and coronal mass ejections from the L1 Lagrange point.
+              </p>
+              <p class="text-muted-cosmic small mb-0">
+                <strong class="text-lavender">Achievement:</strong> India's first dedicated space-based solar mission, delivering uninterrupted space-weather data vital for protecting Earth's satellites, communication networks, and power grids.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-5">
+          <a href="about.html" class="btn-cosmic-primary">
+            <span>Meet the Story Behind VELORA</span>
+            <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== CONSISTENT PREMIUM FOOTER ==================== -->
+  <footer class="velora-footer">
+    <div class="container">
+      <div class="row g-4 g-lg-5">
+        <div class="col-lg-4">
+          <a class="velora-brand mb-3" href="index.html" aria-label="VELORA Home">
+            <span class="velora-brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="4.5" fill="url(#veloraFooterGrad)" />
+                <ellipse cx="12" cy="12" rx="10" ry="3.8" transform="rotate(-24 12 12)" stroke="#C4B5FD" stroke-width="1.4" />
+                <circle cx="19.5" cy="7.5" r="1.4" fill="#FFFFFF" />
+                <defs>
+                  <linearGradient id="veloraFooterGrad" x1="7" y1="7" x2="17" y2="17" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#FFFFFF" />
+                    <stop offset="0.55" stop-color="#C4B5FD" />
+                    <stop offset="1" stop-color="#805AD5" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="velora-brand-text">VELORA</span>
+          </a>
+          <p class="tagline-quote mb-2">Where the Universe Becomes Wonder.</p>
+          <p class="text-muted-cosmic small mb-4">
+            A modern static astronomy and space exploration platform designed to inspire curiosity about planets, galaxies, black holes, nebulae, and humanity's journey beyond Earth.
+          </p>
+          <div class="d-flex gap-2">
+            <a href="#" class="social-btn" aria-label="VELORA on X / Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-btn" aria-label="VELORA on Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="VELORA on YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="social-btn" aria-label="VELORA on GitHub"><i class="bi bi-github"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2 offset-lg-1">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right small"></i> Home</a></li>
+            <li><a href="planets.html"><i class="bi bi-chevron-right small"></i> Solar System</a></li>
+            <li><a href="discoveries.html"><i class="bi bi-chevron-right small"></i> Deep Space</a></li>
+            <li><a href="missions.html"><i class="bi bi-chevron-right small"></i> Space Missions</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right small"></i> About Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="planets.html#comparison"><i class="bi bi-chevron-right small"></i> Planet Table</a></li>
+            <li><a href="discoveries.html#galaxies"><i class="bi bi-chevron-right small"></i> Galaxies</a></li>
+            <li><a href="discoveries.html#black-holes"><i class="bi bi-chevron-right small"></i> Black Holes</a></li>
+            <li><a href="discoveries.html#nebulae"><i class="bi bi-chevron-right small"></i> Nebulae &amp; Stars</a></li>
+            <li><a href="discoveries.html#exoplanets"><i class="bi bi-chevron-right small"></i> Exoplanets</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+          <h3 class="footer-heading">Highlights</h3>
+          <ul class="footer-links">
+            <li><a href="missions.html#apollo-11"><i class="bi bi-chevron-right small"></i> Apollo 11</a></li>
+            <li><a href="missions.html#voyager"><i class="bi bi-chevron-right small"></i> Voyager 1 &amp; 2</a></li>
+            <li><a href="missions.html#jwst"><i class="bi bi-chevron-right small"></i> James Webb Telescope</a></li>
+            <li><a href="missions.html#isro"><i class="bi bi-chevron-right small"></i> ISRO Missions</a></li>
+            <li><a href="about.html#contact"><i class="bi bi-chevron-right small"></i> Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <p class="small text-muted-cosmic mb-0">&copy; 2026 VELORA. All Rights Reserved.</p>
+        <p class="small text-muted-cosmic mb-0">Built with HTML5, CSS3 &amp; Bootstrap 5 &middot; Static Cosmic Atlas</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
